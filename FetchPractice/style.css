@@ -1,0 +1,56 @@
+button {
+    padding: 0.5rem 2rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: orange;
+    color: white;
+}
+
+#add {
+    text-align: center;
+    background-color: #e2d8d8;
+    padding: 0.5rem 2rem;
+
+    border: 2px solid #e2d8d8;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.3s ease;
+    width: 250px;
+}
+
+#add:focus {
+    border-color: orange;
+}
+
+#todo-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+#todo-list div.done {
+    background-color: rgb(241, 75, 75);
+}
+
+
+#todo-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 900px;
+    gap: 12px;
+    margin: 1.25rem auto;
+}
+
+#todo-list div {
+    flex: 0 0 200px;
+    padding: 1rem;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
