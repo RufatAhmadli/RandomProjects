@@ -1,0 +1,159 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+body {
+    font-family: 'Open-Sans', sans-serif;
+    background-color: black;
+    color: white;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 50px;
+    /* Adjust this value until it looks right */
+    width: auto;
+    /* Maintains the aspect ratio so it doesn't stretch */
+    display: block;
+}
+
+.wrapper {
+    min-height: 100vh;
+    background: linear-gradient(to bottom,
+            rgba(255, 64, 50, 0.8),
+            rgba(71, 17, 116, 0.9)),
+        url(images/background.jpg) no-repeat center;
+    background-size: cover;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem;
+}
+
+.sidebar {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.sidebar i {
+    margin-right: 5px;
+}
+
+.sidebar a {
+    color: white;
+}
+
+.sidebar a:hover {
+    color: blue;
+}
+
+li {
+    list-style-type: none;
+}
+
+.main-content {
+    display: flex;
+    max-width: 1200px;
+    height: 100%;
+    margin: 10rem auto;
+    padding: 0 2.5rem;
+    justify-content: center;
+    align-items: start;
+    gap: 3rem;
+}
+
+.main-content form {
+    flex: 1;
+}
+
+.main-content .text-container {
+    flex: 1;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.75rem;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 1rem;
+    border: 0;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+.form-group textarea {
+    resize: none;
+}
+
+.btn {
+    padding: 1rem 1.5rem;
+    border-radius: 20px;
+    width: 100%;
+    border: none;
+    background-color: blueviolet;
+    cursor: pointer;
+}
+
+.text-container h1 {
+    font-size: 3rem;
+    margin: 3rem 0 1.25rem;
+    line-height: 1.2;
+}
+
+.text-container {
+    font-size: 1.05rem;
+}
+
+@media (max-width:768px) {
+    header {
+        flex-direction: column;
+        gap: 1.5rem;
+        text-align: center;
+    }
+
+    .sidebar {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .main-content {
+        flex-direction: column-reverse;
+        justify-content: start;
+        margin: 3rem auto;
+        padding: 0 1.5rem;
+    }
+
+    .main-content form,
+    .main-content .text-container {
+        width: 100%;
+    }
+
+    .text-container h1 {
+        font-size: 2.2rem;
+        text-align: center;
+        margin-top: 0;
+        /* Remove top margin when stacked */
+    }
+
+    .text-container p {
+        text-align: center;
+    }
+}
